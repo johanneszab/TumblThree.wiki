@@ -4,6 +4,8 @@
 
 * Save the column positions and width from the blog manager.
 
+* Parse Options from the commandline and add non-UI mode.
+
 * Bandwidth throttling so that the connection is not fully utilized.
 
 * Maybe add pinterest or other tumblr similar pages?
