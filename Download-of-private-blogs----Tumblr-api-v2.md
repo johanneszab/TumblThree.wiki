@@ -12,4 +12,4 @@ Change these settings:
 * SecretKey == OAuth consumer secret
 * OAuthCallbackUrl == Default callback url
 
-and save the file. Now TumblrThree is basically your developed app and can register it via the Settings window and after entering your credentials, you should have TumblThree popping up under _My Apps_ in your tumblr.com account.
+and save the file. Now TumblThree is basically your developed app and you can register it via the Settings window. After entering your tumblr account credentials, you should have your registered application popping up under _My Apps_ in your tumblr.com account.
