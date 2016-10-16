@@ -1,4 +1,4 @@
-Newly registered applications using the version 2 api are rate limited to 250 requests per hour, and 5,000 requests per day. I've applied for rate limit removal, but it looks like they won't so it, which isn't too surprising. There might still be the option to login via the webpage, parse everything and use the cookies for authentication since the webpage itself is probably not limited in anyway, but it that's probably too much work for me right now.
+Newly registered applications using the version 2 api are rate limited to 250 requests per hour, and 5,000 requests per day. I've applied for rate limit removal, but it looks like they won't do it, which isn't too surprising. There might still be the option to login via the webpage, parse everything and use the cookies for authentication since the webpage itself is probably not limited in anyway, but it that's probably too much work for me right now.
 
 Another option is that everyone who needs private blog downloads can at least register their own application. Then you can have the 5000 requests/day for you alone and won't have to share it with other people. 
 
