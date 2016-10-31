@@ -20,6 +20,8 @@
 
 * Auto update the blogs in a defined time interval.
 
+* Download only original content, no reblogs.
+
 * Redesign the UI layout and the controls.
 
 * Move the blog index (i.e. .tumblr) files to a separate, user definable folder?
