@@ -1,20 +1,33 @@
 # TumblThree - A Tumblr Blog Backup Application
 
-TumblThree is the code rewrite of [TumblTwo](https://github.com/johanneszab/TumblTwo) using C# with WPF and the MVVM pattern. It uses the [Win Application Framework (WAF)](https://github.com/jbe2277/waf) and allows you to download picture, video, audio, text, chat, quote and link posts from a given Tumblr blog.
+TumblThree is the code rewrite of [TumblTwo](https://github.com/johanneszab/TumblTwo), a free and open source Tumblr blog backup application, using C# with WPF and the MVVM pattern. It uses the [Win Application Framework (WAF)](https://github.com/jbe2277/waf). It downloads photo, video, audio and text posts from a given tumblr blog.
 
 ### New Features (over TumblTwo):
-* Internationalization support.
+* Internationalization support (currently available: zh, ru, de, fr, es).
 * Autosave of the queuelist.
 * Save, clear and restore the queuelist.
-* Taskbar buttons and key bindings.
-* Download of text, audio, quote, conversation and link posts
-* Preview of photos & videos
+* Download of text, audio, quote, conversation, link and question posts.
+* Download meta information for photo, video and audio posts.
+* Downloads inlined photos and videos (e.g. photos embedded in question&answer posts).
+* Download of \_raw image files (original/higher resolution pictures). 
+* A downloader for private blogs (login required blogs).
+* A downloader for downloading "liked by" photos and videos instead of a tumblr blog.
+* A downloader for downloading photos and videos from the tumblr tag search (e.g. http://www.tumblr.com/tagged/keyword) (login required).
+* A downloader for downloading photos and videos from the tumblr search (e.g. http://www.tumblr.com/search/keywords).
+* An option to download an url list instead of the actual files.
+* Allows to download only original content of the blog and skip reblogged posts.
 * Set a time interval for a automatic download (e.g. during nights).
+* Can download only specific blog pages instead of the whole blog.
+* Uses SSL instead of unsecure http connections.
+* Allows to set a proxy.
+* A bandwidth throttler.
+* Preview of photos & videos.
+* Taskbar buttons and key bindings.
 
 ### New Features (over TumblOne):
-* Multiple simultaneous picture downloads of a single blog.
+* Multiple simultaneous downloads of a single blog.
 * Multiple simultaneous downloads of different blogs, customizable in the settings.
-* Download of tumblr.com hosted videos
+* Download of tumblr.com hosted videos.
 * It is possible to download images from blogs only for specific tags.
 * A clipboard monitor that detects *http(s):// .tumblr.com* urls in the clipboard (copy and paste) and automatically adds the blog to the bloglist.
 * A download queue for blogs.
@@ -24,4 +37,4 @@ TumblThree is the code rewrite of [TumblTwo](https://github.com/johanneszab/Tumb
 * Source code at github (Written in C# using WPF and MVVM).
 
 ## Screenshot:
-![TumblTwo Main UI](http://www.jzab.de/sites/default/files/images/tumblthree.png?raw=true "TumblThree Main UI")
+![TumblThree Main UI](http://www.jzab.de/sites/default/files/images/tumblthree.png?raw=true "TumblThree Main UI")
