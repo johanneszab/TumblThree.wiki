@@ -2,11 +2,7 @@
 
 * Parse Options from the commandline and add non-UI mode.
 
-* ~~Use the posts creation time as file creation time.~~
-
 * Maybe add 500px, instagram, flickr, pinterest or other tumblr similar pages?
-
-* ~Download only original content from a Tumblr blog, no reblogs.~~
 
 * Redesign the UI layout and the controls.
 
@@ -26,20 +22,17 @@
 * Linux (G)UI
 
 ## Code Enhancements ##
+Possible things to improve.
 
-* ~~Create a top to bottom async/await implementation. At some points there are still I/O bound methods wrapped in Task.Run() which starts a additional thread on the threadpool which is most likely unnecessary. I've started a [new async branch](https://github.com/johanneszab/TumblThree/tree/async) where I've added an AsyncDelegateCommand so that everything except the url grabber and downloader thread should be converted to async/await I guess.~~
-* Use more events for database/UI updates instead of methods.
-* We could combine all the WebRequest code including a resumable FileDownload method etc in one class and add nice events which update the UI and provide the current downloadspeed in kb/s or update other statistics.
-* Redesign and clean up the database structures.
-* Repository pattern.
-* Unit tests, probably to late :/ and probably my task.
+* Code refactoring.
+* Unit tests.
 * Documentation (probably my task).
-* ~~Make writes async. Right now every open file uses a thread from the threadpool~~
-* ~~In the Downloader.cs class, clear the statisticsBag after stats have been processed to free memory for downloads of large blogs. The grabber should be way faster than the downloader.~~
-* In the AbstractDownloader.cs class, remove a Task from the trackedTasks list after a file download was successfully completed to free memory for downloads of large blogs.
-* Use composition instead of inheritance for the Crawler classes as it's already messy?
+* Redesign and clean up the database structures?
+  * We could implement a FolderBrowser that allows to browse through the filesystem from the main user interface, thus working like a FTP client. It loads and updates the blog manager with the databases found in the corresponding directory and you can submit them to the queue.
+* Use more events driven code, for example in the AbstractDownloader.cs
+* In the AbstractDownloader.cs and Crawler classes, use TPL Dataflow/Actor model instead of creating a huge list of Tasks using a blockingcollection/getconsumingenumerable.
 * Use HttpClient instead of HttpWebRequests for downloading.
-* More general code refactoring ..
+* Better handling of the [TimeoutExceptions](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Applications/Extensions/TaskTimeoutExtension.cs) that were introduced to terminate dead connections in wonky internet connections. I.e. notify the user that a connection dropped and act accordingly.
 * ..
 
 ## How to add new website crawler ##
