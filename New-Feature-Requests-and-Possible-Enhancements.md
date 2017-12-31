@@ -44,10 +44,9 @@ You can check [this commit](https://github.com/johanneszab/TumblThree/commit/efc
 
 In essence, you have to do:
 
-* Implement the [ICrawler interface](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Applications/Crawler/ICrawler.cs) and override the Crawl method to start the crawler and a DownloadBlogAsync task from the IDownloader interface. [See here](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Applications/Crawler/TumblrTagSearchCrawler.cs#L31) for an example implementation in the TumblrTagSearchCrawler.
+* Implement the [ICrawler interface](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Applications/Crawler/ICrawler.cs) and override the Crawl method to start the crawler and a DownloadBlogAsync task from the IDownloader interface. [See here](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Applications/Crawler/TumblrTagSearchCrawler.cs#L38) for an example implementation in the TumblrTagSearchCrawler.
 * The [url validator](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Domain/Models/Validator.cs) needs adjustments to detect proper urls.
 * Add your [BlogType](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Domain/Models/BlogTypes.cs).
 * Add your Crawler to the [CrawlerFactory](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Applications/Crawler/CrawlerFactory.cs).
 * Add your BlogType to the [BlogFactory](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Domain/Models/BlogFactory.cs).
-* Update the [CanAdd() method](https://github.com/johanneszab/TumblThree/blob/master/src/TumblThree/TumblThree.Applications/Controllers/ManagerController.cs#L258) in the ManagerController.cs.
 * You might want to add a new DetailsView.cs if you want different checkboxes or statistics.
